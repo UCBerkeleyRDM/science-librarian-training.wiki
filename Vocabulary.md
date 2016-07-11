@@ -11,16 +11,16 @@
 * Members - Collaborators in an organizational site.
 
 ### Git-related
-* Repository - A group of files associated with a project
-* Clone (fork, copy) - v., To create a copy of a repository; n., such copy
-* Commit - v., To submit your changes (new or edited files) to the repository; per Software Carpentry: to record the current state of a set of files; n., the record of those particular changes.
+* Repository - A collection of files in a project
+* Clone/fork/copy - v., Create a copy of a repository; n., such copy
+* Commit - v., Submit your changes (new or edited files) to the repository; per Software Carpentry: to record the current state of a set of files; n., the record of those particular changes.
 * Remote repository - The shared repository that holds the project files, the history of changes, etc.
 * Local repository - The group of files on one's own computer, i.e, the computer where the actual work (editing, coding, etc.) is done.
 * Origin - The particular remote repository that is the source of the files and history in a local repository.
 * Underlying files - the files contained in, and managed by, a git repository. Usually, there is one set of files associated with the origin and another associated with the local repository. Use git and GitHub to keep these in sync.
 * .git folder - The folder within your local repository that holds the history of changes to your project. On your local computer, look in the folder to which you cloned the repository. You will see this folder (if you have set your machine to display dot files). 
 
-* Branch - Git's way of allowing work to be done by multiple people, or on multiple tasks/topics/issues, simultaneously.
+* Branch - A co-existing version of a file; git's way of allowing work to be done by multiple people, or on multiple tasks/topics/issues, simultaneously.
 * Master branch - This is the branch with the current accepted version of the files
 * Working branch (aka feature branch, topic branch) - a branch from the master in which you add or make changes to files.
 
