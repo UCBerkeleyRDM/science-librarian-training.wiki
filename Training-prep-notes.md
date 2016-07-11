@@ -1,0 +1,1 @@
+Notes in preparation for science librarian training
