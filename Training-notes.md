@@ -33,9 +33,8 @@
 * Diff - Comparison of a file at two different points in time.
 * Log - The history of changes made to a file.
 
-## Instructional notes
+cf. Instructional notes
 
-
-## Logistical questions
+cf. Logistical questions
 * Review GitHub Desktop install process
 * Add all librarians as members of library-science-training repo. Give members write permissions?
