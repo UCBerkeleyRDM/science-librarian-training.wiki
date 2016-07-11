@@ -8,7 +8,7 @@
 
 ### GitHub-related
 * Account - A GitHub account; can be free or paid, allowing public or private sites.
-* Organization - A GitHub site (collection of repositories) designed for group collaboration  (??)
+* Organization - A GitHub site (collection of repositories) designed for group collaboration
 * Members - Collaborators in an organizational site.
 
 ### Git-related
