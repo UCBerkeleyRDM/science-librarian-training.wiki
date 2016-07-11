@@ -1,3 +1,3 @@
 Welcome to the science-librarian-training wiki!  
 
-[Training notes](https://github.com/UCBerkeleyRDM/science-librarian-training/wiki/Training-notes)
+[Training prep notes](https://github.com/UCBerkeleyRDM/science-librarian-training/wiki/Training-prep-notes)
