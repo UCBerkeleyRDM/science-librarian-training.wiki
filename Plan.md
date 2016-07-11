@@ -5,7 +5,8 @@
 * Set-up: download and install [GitHub Desktop] (https://desktop.github.com/) - we will help
 * Step 1: Clone our existing science-librarian-training repository to your GitHub Desktop   
 ... Browse to the [UCBerkeleyRDM] (https://github.com/UCBerkeleyRDM/) GitHub repository.  
-... Click the science-librarian-training link
+... Click the science-librarian-training link  
+... Click "Clone or Download" and select "Open in Desktop"
 * 
 
 
