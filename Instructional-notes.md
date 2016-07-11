@@ -8,6 +8,6 @@
    ... "Further learning":  slide 33
 
 * Software Carpentry 'Git for novices': https://github.com/swcarpentry/git-novice  
-   ... clone this to your local repo, then open index.html 
+   ... clone this to your local repo, then open index.html  
    ... uses command line (terminal) rather than GitHub Desktop  
    ... "Reference": open reference.html
