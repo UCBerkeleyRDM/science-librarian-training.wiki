@@ -1,4 +1,4 @@
-* Today's goal: To introduce git and GitHub; to familiarize you with the terms and the process of using GitHub; to step you through a cycle of contributing to a project.
+* Today's goal: To introduce git and GitHub; to familiarize you with the terms and the process of using GitHub; to step you through a cycle of contributing to a project. "How many of you have used git or GitHub? How many have used it via the command line?
 * What is version control? Why use it? To contribute to a common project, or to start your own project from an existing one
 * What are git and GitHub
 * An analogy: mastering the cake recipe... terms to use: repository, clone. 
