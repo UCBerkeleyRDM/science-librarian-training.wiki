@@ -23,15 +23,15 @@
 
 * Branch - Git's way of allowing work to be done by multiple people, or on multiple tasks/topics/issues, simultaneously.
 * Master branch - This is the branch with the current accepted version of the files
-* Working branch (aka Feature branch, topic branch) - a branch from the master in which you add or make changes to files.
+* Working branch (aka feature branch, topic branch) - a branch from the master in which you add or make changes to files.
 
-* Pull 
-* Merge
-* Push 
-* Pull request
-* Staging area
-* Diff
-* Log
+* Pull (sync; fetch-plus-merge) - to bring the current state of one repository to your repository, incorporating changes into the existing files. _Before doing any work in your local repository, be sure to pull from the origin: you want to be working on the latest copy of the files!_
+* Merge - to combine changes made elsewhere into an existing file; git does a great job of handling conflicts that arise when multiple changes are made to the same file. Sometimes, though, this can get very complicated.
+* Push (publish) - To send changes made in one repository to a remote repository. 
+* Pull request - A request to a remote repository that changes you've committed in a local branch be merged into the master branch of that repository.
+* Staging area - The virtual space in your local repository that holds the work you have done prior to that work being committed to the repository.
+* Diff - Comparison of a file at two different points in time.
+* Log - The history of changes made to a file.
 
 ## Instructional notes
 
