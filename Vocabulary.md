@@ -1,4 +1,3 @@
-# Training notes for July 12 workshop
 ## Terms to define
 
 ### General
