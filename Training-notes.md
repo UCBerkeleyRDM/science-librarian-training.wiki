@@ -3,7 +3,7 @@
 
 * Version control - see Bret Davidson's slides [3](http://bretdavidson.github.io/dvil_github/index.html#/3) and [4](http://bretdavidson.github.io/dvil_github/index.html#/4)
 * [git](https://git-scm.com/) - software for tracking changes; a distributed version control program
-* [GitHub](github.com) - A company that provides tools for hosting and git repositories and managing Git-based projects
+* [GitHub](https://github.com) - A company that provides tools for hosting and git repositories and managing Git-based projects
 
 * Repository - A group of files associated with a project
 * Clone (fork, copy) - To create a copy of a repository
