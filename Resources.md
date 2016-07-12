@@ -14,4 +14,5 @@ Documentation
     GitHub Help: https://help.github.com
 
 ### From [Version Control with Git] () by Software Carpentry  
-[Reference](https://github.com/swcarpentry/git-novice/blob/gh-pages/reference.md)
+[Reference](https://github.com/swcarpentry/git-novice/blob/gh-pages/reference.md)  
+__Note that Software Carpentry teaches git using the command line interface.__
