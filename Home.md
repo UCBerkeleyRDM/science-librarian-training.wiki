@@ -1,5 +1,5 @@
 # Introduction to Git & GitHub  
-for Science Librarians  
+# for Science Librarians  
 
 Research Data Management
 July 12, 2016
