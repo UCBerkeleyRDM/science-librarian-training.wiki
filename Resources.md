@@ -23,3 +23,6 @@ _Note that Software Carpentry teaches git using the command line interface._
 
 ### From [GitHub Guides](https://guides.github.com)
 [Making your code citable](https://guides.github.com/activities/citable-code/)
+
+### More from [Github.com](github.com)
+[Choose an open source license](http://choosealicense.com)
