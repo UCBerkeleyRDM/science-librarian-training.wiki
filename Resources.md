@@ -1,4 +1,17 @@
-TODO: recreate this page ... it got inadvertently deleted!
+### From [Git and GitHub Overview] (https://bretdavidson.github.io),  
+presented at Data Visualization Institute for Librarians (June 2016)  
+by Heidi Tebbe and Bret Davidson, NCSU Libraries
 
-Add details from Bret Davidson's slide deck  
-Add details from Software Carpentry slide deck
+Free Tutorials
+
+    Try Git: https://www.codeschool.com/courses/try-git
+    Pro Git Ebook: https://git-scm.com/book/en/v2
+    GitHub Guides: https://guides.github.com
+
+Documentation
+
+    git Documentation: https://git-scm.com/documentation
+    GitHub Help: https://help.github.com
+
+### From [Version Control with Git] () by Software Carpentry  
+[Reference](https://github.com/swcarpentry/git-novice/blob/gh-pages/reference.md)
