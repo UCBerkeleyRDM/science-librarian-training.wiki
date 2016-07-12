@@ -33,4 +33,3 @@
 * Log - The history of changes made to a file.
 
 cf. [Resources] (https://github.com/UCBerkeleyRDM/science-librarian-training/wiki/Resources)  
-cf. [Logistical issues] (https://github.com/UCBerkeleyRDM/science-librarian-training/wiki/logistical-issues)
