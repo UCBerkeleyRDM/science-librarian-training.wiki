@@ -32,4 +32,3 @@
 * Diff - Comparison of a file at two different points in time.
 * Log - The history of changes made to a file.
 
-cf. [Resources] (https://github.com/UCBerkeleyRDM/science-librarian-training/wiki/Resources)  
