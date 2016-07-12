@@ -1,4 +1,4 @@
-# Notes for science librarian training
+# Science librarian training
 
 ## Today's goal 
 To introduce Git and GitHub; to familiarize librarians with major concepts and terms; to demonstrate a cycle of contributing to a project; to give librarians an opportunity to commit a change to GitHub. 
