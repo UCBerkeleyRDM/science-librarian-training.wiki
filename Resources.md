@@ -21,5 +21,5 @@ _Note that Software Carpentry teaches git using the command line interface._
 [Citation](https://github.com/swcarpentry/git-novice/blob/gh-pages/12-citation.md)  
 [Open Science](https://github.com/swcarpentry/git-novice/blob/gh-pages/10-open.md)
 
-### From GitHub Guides
-[How to make your code citable](https://guides.github.com/activities/citable-code/)
+### From [GitHub Guides](https://guides.github.com)
+[Making your code citable](https://guides.github.com/activities/citable-code/)
