@@ -13,6 +13,10 @@ Documentation
     git Documentation: https://git-scm.com/documentation
     GitHub Help: https://help.github.com
 
-### From _Version Control with Git_ by Software Carpentry  
+### From _Version Control with Git_ 
+by [Software Carpentry](http://software-carpentry.org)   
+ 
 [Reference](https://github.com/swcarpentry/git-novice/blob/gh-pages/reference.md)  
-_Note that Software Carpentry teaches git using the command line interface._
+   _Note that Software Carpentry teaches git using the command line interface._
+
+[Open Science](https://github.com/swcarpentry/git-novice/blob/gh-pages/10-open.md)
