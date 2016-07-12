@@ -1,4 +1,4 @@
-### From [Git and GitHub Overview] (https://bretdavidson.github.io),  
+### From [Git and GitHub Overview] (https://bretdavidson.github.io/dvil_github),  
 presented at Data Visualization Institute for Librarians (June 2016)  
 by Heidi Tebbe and Bret Davidson, NCSU Libraries
 
